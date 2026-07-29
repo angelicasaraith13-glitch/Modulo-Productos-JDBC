@@ -1,0 +1,27 @@
+============================================================
+ EVIDENCIA GA7-220501096-AA2-EV01
+ Codificación de módulos del software (JDBC · CRUD)
+============================================================
+
+APRENDICES
+  · Angélica Saraith Herrera Osorio
+  · Martha Leonor Osorio Gómez
+
+PROGRAMA
+  Tecnólogo en Análisis y Desarrollo de Software · Ficha 3282766
+
+INSTRUCTOR
+  Jhon Faiber Cerquera Sánchez
+
+------------------------------------------------------------
+ENLACE DEL REPOSITORIO (GitHub)
+  https://github.com/grupoguerreroherrera/Modulo-Productos-JDBC
+
+  * Repositorio del grupo: grupoguerreroherrera
+  * Rama principal: main
+------------------------------------------------------------
+
+CONTENIDO DEL REPOSITORIO
+  · Código fuente del módulo (src/)
+  · Script de base de datos (basedatos/inventario_db.sql)
+  · README.md con instrucciones de compilación y ejecución
